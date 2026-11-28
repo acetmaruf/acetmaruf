@@ -4,7 +4,7 @@ Her gün hangi projede çalıştığımın kısa kaydı. Otomatik tutulur.
 
 ## 28 Kasım 2026
 
-- GitHub'da 2 katkı
+- GitHub'da 22 katkı
 
 ## 27 Kasım 2026
 

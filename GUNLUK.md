@@ -2,6 +2,10 @@
 
 Her gün hangi projede çalıştığımın kısa kaydı. Otomatik tutulur.
 
+## 8 Aralık 2026
+
+- Bilgisayar başında değildim, kayıt bulut yedeğinden.
+
 ## 7 Aralık 2026
 
 - GitHub'da 17 katkı

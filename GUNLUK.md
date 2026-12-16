@@ -4,7 +4,7 @@ Her gün hangi projede çalıştığımın kısa kaydı. Otomatik tutulur.
 
 ## 16 Aralık 2026
 
-- Bilgisayar başında değildim, kayıt bulut yedeğinden.
+- Bugün kod commit'i yok, plan ve içerik günü.
 
 ## 15 Aralık 2026
 

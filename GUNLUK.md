@@ -2,6 +2,10 @@
 
 Her gün hangi projede çalıştığımın kısa kaydı. Otomatik tutulur.
 
+## 18 Aralık 2026
+
+- Bugün kod commit'i yok, plan ve içerik günü.
+
 ## 17 Aralık 2026
 
 - Bugün kod commit'i yok, plan ve içerik günü.

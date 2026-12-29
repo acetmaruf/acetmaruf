@@ -2,6 +2,10 @@
 
 Her gün hangi projede çalıştığımın kısa kaydı. Otomatik tutulur.
 
+## 29 Aralık 2026
+
+- Bugün kod commit'i yok, plan ve içerik günü.
+
 ## 28 Aralık 2026
 
 - GitHub'da 23 katkı

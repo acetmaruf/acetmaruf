@@ -2,6 +2,10 @@
 
 Her gün hangi projede çalıştığımın kısa kaydı. Otomatik tutulur.
 
+## 2 Ocak 2027
+
+- Bugün kod commit'i yok, plan ve içerik günü.
+
 ## 1 Ocak 2027
 
 - GitHub'da 2 katkı
